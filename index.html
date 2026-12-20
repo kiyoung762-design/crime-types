@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>범죄의 유형 — 교통부터 살인까지 · 사건 파일로 읽는 생활 법률</title>
+<meta name="description" content="교통사고부터 살인까지 9개 분야 71개 범죄 유형을 사건 파일처럼 읽고, 「이게 범죄일까?」 일상 사례 30선을 판사처럼 판결해 보는 생활 법률 앱. 공식 법령명·조항·법정형·성립 요건·대처법 수록.">
+<meta name="theme-color" content="#0b1020">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="범죄의 유형">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta property="og:title" content="🚨 범죄의 유형 — 교통부터 살인까지">
+<meta property="og:description" content="사건 파일처럼 읽는 법률 상식 · 「이게 범죄일까?」 30선 · 「내가 판사라면?」 3지선다 판결">
+<meta property="og:type" content="website">
+<link rel="manifest" href="./manifest.json">
+<link rel="icon" type="image/png" sizes="32x32" href="./icons/favicon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="./icons/icon-16.png">
+<link rel="apple-touch-icon" href="./icons/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="./css/app.css?v=1">
+</head>
+<body>
+<div id="app" class="app" aria-live="off"></div>
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+<div id="sheet" class="sheet" hidden>
+  <div class="sheet-backdrop" data-close-sheet="1"></div>
+  <div class="sheet-panel" role="dialog" aria-modal="true" aria-labelledby="sheetTitle">
+    <div class="sheet-grip" aria-hidden="true"></div>
+    <div class="sheet-head">
+      <div id="sheetKicker" class="sheet-kicker"></div>
+      <button type="button" class="sheet-close" id="sheetClose" aria-label="닫기">✕</button>
+    </div>
+    <div id="sheetBody" class="sheet-body"></div>
+  </div>
+</div>
+<script src="./js/data-traffic.js?v=1"></script>
+<script src="./js/data-fraud.js?v=1"></script>
+<script src="./js/data-violence.js?v=1"></script>
+<script src="./js/data-sex.js?v=1"></script>
+<script src="./js/data-theft.js?v=1"></script>
+<script src="./js/data-cyber.js?v=1"></script>
+<script src="./js/data-drugs.js?v=1"></script>
+<script src="./js/data-public.js?v=1"></script>
+<script src="./js/data-serious.js?v=1"></script>
+<script src="./js/data-cases.js?v=1"></script>
+<script src="./js/app.js?v=1"></script>
+</body>
+</html>

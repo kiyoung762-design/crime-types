@@ -1,0 +1,19 @@
+{
+  "name": "범죄의 유형 — 교통부터 살인까지",
+  "short_name": "범죄의 유형",
+  "description": "교통사고부터 살인까지 9개 분야 71개 범죄 유형을 사건 파일처럼 읽고, 「이게 범죄일까?」 일상 사례 30선을 판사처럼 판결해 보는 생활 법률 앱. 판결 기록은 이 기기에만 저장됩니다.",
+  "lang": "ko",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#080c18",
+  "theme_color": "#0b1020",
+  "categories": ["books", "education", "utilities"],
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-192-maskable.png", "sizes": "192x192", "type": "image/png", "purpose": "maskable" },
+    { "src": "icons/icon-512-maskable.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
